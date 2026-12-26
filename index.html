@@ -72,13 +72,40 @@ dialog::backdrop{background:#12282952}.detailTop{position:sticky;top:0;backgroun
 dl{display:grid;grid-template-columns:repeat(2,1fr);gap:13px 16px;background:#f5f9f8;padding:17px;border-radius:11px;margin:16px 0 23px}dt{font-size:12px;color:#556a66}dd{margin:3px 0 0;font-weight:600}
 .detail a{height:43px;margin-top:24px}.detail .muted{font-size:12px;margin-top:12px}
 .cal{padding:20px;margin-bottom:18px}.cal .flex{justify-content:space-between;margin-bottom:14px}.week{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center;color:var(--muted);font-size:13px}.week button{padding:8px;height:45px;background:#f6f8f8;border-radius:7px;display:flex;justify-content:space-around;align-items:center;color:var(--ink)}.week button:disabled{color:#9ca9a7;cursor:default}.week span{font-size:12px;color:var(--green);font-weight:600}.week button.selected,.week button:not(:disabled):hover{background:var(--green);color:white}.week .selected span,.week button:hover span{color:white}.week .today{box-shadow:inset 0 0 0 1px var(--green)}
-@media(max-width:1100px){.stat{padding:17px;min-height:112px}.stats{gap:10px}.num{font-size:31px}.ring{width:50px;height:50px;right:7%;bottom:18px}.header{gap:24px}nav{gap:20px}.sync{font-size:11px}.end{gap:8px}th:nth-child(3){width:18%}th:nth-child(5),td:nth-child(5){display:none}.tabs button{padding-inline:10px}}
+@media(max-width:1100px){.stat{padding:17px;min-height:112px}.stats{gap:10px}.num{font-size:31px}.ring{width:50px;height:50px;right:7%;bottom:18px}.header{gap:24px}nav{gap:20px}.sync{font-size:11px}.end{gap:8px}th:nth-child(3){width:18%}th:nth-child(5){width:12%}.tabs button{padding-inline:10px}}
 @media(max-width:930px){.header{flex-wrap:wrap;padding-top:14px;gap:10px}.header nav{order:3;width:100%;height:44px;gap:28px}.brand{font-size:19px}.stats{grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:15px}.plot{max-height:40px}.stat{min-height:103px;padding:16px 20px}.num{margin-top:9px}.wrap{width:94%}main{padding:18px 0}.heading{padding:17px}.tools{padding:0 17px 15px}.filters{gap:6px}.filters select{max-width:144px}th:nth-child(3){width:19%}th:nth-child(4){width:14%}td .flex{gap:10px}th:first-child,td:first-child{padding-left:15px}th:last-child,td:last-child{padding-right:12px}.symbol{width:36px;height:36px}}
 @media(max-width:700px){.wrap{width:calc(100% - 28px)}.brand{gap:7px;font-size:18px}.brand svg{width:31px;height:31px}.header nav{gap:0;justify-content:space-between;height:40px}.header nav button{font-size:13px;gap:5px}.header nav svg{width:15px}.sync{font-size:11px;gap:4px}.end{gap:12px}.end .btn{padding:0 6px;border:none;height:29px}.end .btn span{display:none}main{padding-top:14px}.stats{gap:9px}.stat{padding:13px 14px;min-height:92px;border-radius:11px}.label{font-size:12px;gap:5px}.label svg{width:15px}.num{font-size:27px;gap:4px}.unit{font-size:11px}.plot{width:33%;bottom:16px}.radar{width:75%;bottom:-16px}.ring{width:41px;height:41px;bottom:14px;right:8%}.ring span{font-size:10px}
-.panel{border-radius:11px}.heading{flex-wrap:wrap;gap:12px;padding:14px}.heading h1{font-size:17px}.heading .end{width:100%}.search{width:100%;flex:1;height:37px}.tools{gap:10px;padding:0 12px 13px}.search kbd{display:none}.tabs{gap:4px;overflow:auto;flex-wrap:nowrap;width:100%;scrollbar-width:none}.tabs button{font-size:12px;padding:6px 9px;flex:1}.filters{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}.filters select{max-width:100%;min-width:0;width:100%;font-size:12px;padding:0 3px;height:33px}
-thead{display:none}table,tbody{display:block}table{border-top:1px solid var(--line)}tbody tr{padding:15px 13px;display:grid;grid-template-columns:1fr auto auto;gap:12px 8px;position:relative;border-bottom:1px solid var(--line)}
+.panel{border-radius:11px}.heading{flex-wrap:wrap;gap:12px;padding:14px}.heading h1{font-size:17px}.heading .end{width:100%}.search{width:100%;flex:1;height:37px}.tools{gap:10px;padding:0 12px 13px}.search kbd{display:none}.tabs{gap:4px;overflow:auto;flex-wrap:nowrap;width:100%;scrollbar-width:none}.tabs button{font-size:12px;padding:6px 9px;flex:1}.filters{width:100%;display:grid;grid-template-columns:repeat(2,1fr)}.filters select{max-width:100%;min-width:0;width:100%;font-size:12px;padding:0 3px;height:33px}
+table,tbody{display:block}table{border-top:1px solid var(--line)}tbody tr{padding:15px 13px;display:grid;grid-template-columns:1fr auto auto;gap:12px 8px;position:relative;border-bottom:1px solid var(--line)}
 td,td:first-child,td:last-child{display:block;border:0;padding:0}td:first-child{grid-column:1/-1;padding-right:32px}td:last-child{position:absolute;right:7px;top:10px}td:last-child .more{display:none}.symbol{display:none}.date{font-size:12px;gap:4px;height:25px}.price{font-size:15px;white-space:nowrap}.ai{font-size:11px;padding:3px 6px}.meta{font-size:11px;margin-top:6px;gap:6px}.pager{padding:11px;gap:4px}.pager span{font-size:12px}.pager .ic{width:27px}.week{gap:3px}.cal{padding:10px}.week button{height:49px;padding:2px;flex-direction:column;justify-content:center;font-size:12px}.week span{font-size:10px}.detail,.detailTop{padding:18px}footer{gap:5px}.detail h2{font-size:18px}}
 @media(max-width:390px){.header nav svg,.sync:before{display:none}.header nav{gap:6px}.header nav button{font-size:12px}.stat{padding:13px 10px}.plot{width:28%}.tabs button{padding-inline:6px}.date .tag{font-size:10px;padding-inline:4px}.date{gap:3px;font-size:11px}.ai{padding-inline:4px}.ring{right:5%}.meta{gap:4px}.num{font-size:24px}.sync{font-size:10px}.brand{font-size:16px}.end{gap:6px}}
+th[data-sort]{padding-block:0;cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort] button{display:flex;align-items:center;gap:6px;width:100%;height:45px;text-align:left}
+th[data-sort] svg{color:#9aa9aa}
+th[data-sort]:is(:hover,[aria-sort]){color:var(--green);background:#eff8f5}
+th[data-sort]:is(:hover,[aria-sort]) svg{color:inherit}
+th[aria-sort] button{font-weight:650}
+th[aria-sort=ascending] .down,th[aria-sort=descending] .up{opacity:.2}
+@media(min-width:701px) and (max-width:980px){
+ th[data-sort]:nth-child(n){font-size:12px;padding-inline:6px}
+ th[data-sort]:first-child{padding-left:14px}
+ th[data-sort] button{gap:3px}
+ th:nth-child(2){width:15%}th:nth-child(3){width:16%}th:nth-child(5){width:14%}
+ th:last-child{width:86px}
+}
+@media(max-width:700px){
+ thead{display:block}thead tr{display:flex;background:#f7f9f9;padding:0 8px;justify-content:space-between;border-bottom:1px solid var(--line)}
+ thead th[data-sort]:nth-child(n){display:block;width:auto;padding:0 3px;border:0;font-size:12px}
+ thead th[data-sort] button{height:40px;gap:3px}
+ thead th:last-child,th .wide{display:none}
+ tbody tr{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 6px}
+ td:first-child{flex:0 0 100%}
+ td:nth-child(5){font-size:11px}
+ td:nth-child(4) .tag{font-size:11px}
+ .date{height:auto}
+
+}
+@media(max-width:355px){thead th[data-sort]:nth-child(n){font-size:11px;padding-inline:2px}thead th[data-sort] button{gap:2px}}
 </style>
 </head>
 <body>
@@ -2253,9 +2280,14 @@ td,td:first-child,td:last-child{display:block;border:0;padding:0}td:first-child{
 <div class="filters">
 <select id="policy" aria-label="AI 政策"><option value="">AI 政策</option><option value="yes">允许或要求 AI</option><option value="allowed">允许 AI</option><option value="required">要求 AI</option><option value="restricted">有限制</option><option value="unspecified">未说明</option><option value="prohibited">禁止 AI</option></select>
 <select id="scope" aria-label="项目范围"></select>
-<select id="order" aria-label="排序"><option value="new">最新收录</option><option value="soon">截止最近</option><option value="money">奖金最高</option><option value="quick">用时最短</option></select>
 </div></div>
-<table aria-label="有奖征集项目"><thead><tr><th>项目名称</th><th>单项最高奖</th><th>截止日期</th><th>AI 政策</th><th>预计用时</th><th>操作</th></tr></thead><tbody id="rows"></tbody></table>
+<table aria-label="有奖征集项目"><thead><tr>
+<th scope="col" data-sort="title"><button><span><span class="wide">项目</span>名称</span></button></th>
+<th scope="col" data-sort="prize_max_cny"><button><span><span class="wide">单项</span>最高奖</span></button></th>
+<th scope="col" data-sort="deadline"><button><span>截止<span class="wide">日期</span></span></button></th>
+<th scope="col" data-sort="ai_policy" title="允许、要求、有限制、禁止。未说明排在最后。"><button><span>AI<span class="wide"> 政策</span></span></button></th>
+<th scope="col" data-sort="estimated_work_minutes"><button><span><span class="wide">预计</span>用时</span></button></th>
+<th scope="col">操作</th></tr></thead><tbody id="rows"></tbody></table>
 <div class="empty" id="empty" hidden></div><div class="pager" id="pager"></div>
 </section>
 <footer><span>按北京时间计算截止日，具体时刻和参赛资格以原公告为准。AI 政策未说明时，请先核实。</span><span id="foot"></span></footer>
@@ -2355,13 +2387,32 @@ function calendar(){
  }
  $('cal').innerHTML=s+'</div>';
 }
+const fields=document.querySelectorAll('th[data-sort]');
+const names=new Intl.Collator('zh-CN',{numeric:true,ignorePunctuation:true});
+const rank={allowed:0,required:1,restricted:2,prohibited:3};
+let sortKey='',direction=1;
+for(const th of fields){
+ const key=th.dataset.sort;
+ th.querySelector('button').insertAdjacentHTML('beforeend','<svg width="11" height="14" viewBox="0 0 12 16" fill="currentColor" aria-hidden="true"><path class="up" d="M6 1 11 7H1Z"/><path class="down" d="M6 15 1 9H11Z"/></svg>');
+ th.onclick=()=>{
+  direction=sortKey===key?-direction:key==='prize_max_cny'?-1:1;
+  sortKey=key;page=1;draw();
+ };
+}
+function compare(a,b){
+ if(!sortKey)return 0;
+ const value=r=>sortKey==='ai_policy'?rank[r.ai_policy]:(r[sortKey]===''?null:r[sortKey]);
+ const x=value(a),y=value(b);
+ if(x==null||y==null)return Number(x==null)-Number(y==null);
+ return direction*(typeof x==='number'?x-y:names.compare(x,y));
+}
 function setup(){
  const items=view==='send'?[['','全部进度'],['sent','已投稿及后续'],['receipt','已收件'],['draft','准备中'],['win','入围或获奖']]:
  view==='grid'?[['',mode==='all'?'全部在征':'全部条件'],['zero','零成本'],['fast','1 小时内'],...(local?[['unsent','未投稿']]:[]),['closed','已截止'],['pending','待验证'],['any','全部历史']]:
  [['','全部项目'],['open','正在征集'],['closed','已截止']];
  $('scope').innerHTML=items.map(([k,t])=>'<option value="'+k+'">'+t+'</option>').join('');
- $('order').options[0].textContent=view==='send'?'最新进度':'最新收录';
- $('order').value=view==='cal'||mode==='soon'?'soon':mode==='big'?'money':'new';
+ sortKey=view==='cal'||mode==='soon'?'deadline':mode==='big'?'prize_max_cny':'';
+ direction=mode==='big'?-1:1;
  $('query').value='';$('policy').value='';kind=-1;page=1;
  draw();
 }
@@ -2371,8 +2422,8 @@ function selectRows(){
  const pool=view==='send'?all.filter(r=>stage(r)):view==='star'?all.filter(r=>saved[r.id]):view==='cal'?projects.filter(r=>r.status!=='待验证'&&r.deadline?.startsWith(pick||month)):['closed','pending','any'].includes(scope)?projects:stats.find(x=>x[0]===mode)[3];
  const out=pool.filter(r=>(!check[scope]||check[scope](r))&&(kind===-1||r.types.includes(kind))&&q.every(s=>r.text.includes(s))&&(!ai||(ai==='yes'?['allowed','required'].includes(r.ai_policy):(r.ai_policy||'unspecified')===ai)));
  const newest=r=>view==='send'?when(r):r.first_seen||'';
- const sort={new:(a,b)=>newest(b).localeCompare(newest(a)),money:(a,b)=>(b.prize_max_cny??-1)-(a.prize_max_cny??-1),soon:(a,b)=>(scope==='closed'?-1:1)*((a.deadline||'9999').localeCompare(b.deadline||'9999')),quick:(a,b)=>(a.estimated_work_minutes??1e9)-(b.estimated_work_minutes??1e9)};
- return out.sort((a,b)=>sort[$('order').value](a,b)||sort.soon(a,b)||a.i-b.i);
+ return out.sort((a,b)=>compare(a,b)||newest(b).localeCompare(newest(a))||
+  (a.deadline||'9999').localeCompare(b.deadline||'9999')||a.i-b.i);
 }
 function badge(r){
  if(r.status==='已截止'||r.status==='待验证')return tag(r.status);
@@ -2389,6 +2440,10 @@ function row(r){
  return '<tr data-open="'+r.i+'"><td><div class="flex"><span class="symbol s'+idx+'">'+icon(symbols[idx],21)+'</span><div><button class="project" data-open="'+r.i+'">'+esc(r.title)+'</button><div class="meta">'+meta+'</div></div></div></td><td><span class="'+(r.prize_max_cny==null?'muted':'price')+'">'+fmt(r.prize_max_cny)+'</span></td><td><div class="date">'+esc(r.deadline||'待确认')+badge(r)+'</div></td><td>'+policy(r)+'</td><td class="muted">'+mins(r.estimated_work_minutes)+'</td><td>'+fav(r)+'<button class="ic more" data-open="'+r.i+'" aria-label="查看详情">'+icon('right',16)+'</button></td></tr>';
 }
 function draw(){
+ for(const th of fields){
+  if(th.dataset.sort===sortKey)th.setAttribute('aria-sort',direction===1?'ascending':'descending');
+  else th.removeAttribute('aria-sort');
+ }
  const history=['any','closed','pending'].includes($('scope').value);
  for(const [key,value] of Object.entries({view,kind,mode:history?'':mode})){
   document.querySelectorAll('[data-'+key+']').forEach(b=>{
@@ -2444,7 +2499,7 @@ document.addEventListener('click',e=>{
  else if('reset' in d||b.id==='reset')reset();
 });
 $('drawer').onclick=e=>{if(e.target===$('drawer')&&e.clientX<$('drawer').getBoundingClientRect().left)$('drawer').close()};
-for(const k of ['policy','scope','order','query'])$(k).addEventListener(k==='query'?'input':'change',()=>{
+for(const k of ['policy','scope','query'])$(k).addEventListener(k==='query'?'input':'change',()=>{
  page=1;if(k==='scope'&&['any','closed','pending'].includes($('scope').value))mode='all';draw();
 });
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!$('drawer').open&&document.activeElement!==$('query')){e.preventDefault();$('query').focus()}});
